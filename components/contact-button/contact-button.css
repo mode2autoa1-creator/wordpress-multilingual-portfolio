@@ -1,0 +1,48 @@
+/* Floating contact button: accent-colour trigger styles. */
+body .contact-fab .contact-fab__trigger,
+body .contact-fab:not(.is-open) .contact-fab__trigger {
+  color: var(--color-dark, #111318);
+  background: var(--color-yellow, #ffd84d);
+  border: 1px solid rgba(17, 19, 24, 0.14);
+  box-shadow: 0 3px 12px rgba(17, 19, 24, 0.10);
+  animation: none;
+  filter: none;
+}
+
+body .contact-fab .contact-fab__trigger::after,
+body .contact-fab:not(.is-open) .contact-fab__trigger::after {
+  content: none;
+  animation: none;
+  box-shadow: none;
+}
+
+body .contact-fab .contact-fab__trigger svg {
+  width: 28px;
+  height: 28px;
+}
+
+body .contact-fab.is-open .contact-fab__trigger {
+  transform: none;
+}
+
+body .contact-fab .contact-fab__trigger:focus-visible {
+  outline: 2px solid var(--color-dark, #111318);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body .contact-fab .contact-fab__trigger:hover {
+    background: var(--color-yellow-deep, #f5c542);
+    box-shadow: 0 4px 14px rgba(17, 19, 24, 0.13);
+    transform: translateY(-1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body .contact-fab .contact-fab__trigger {
+    transition: none;
+  }
+  body .contact-fab .contact-fab__trigger:hover {
+    transform: none;
+  }
+}
